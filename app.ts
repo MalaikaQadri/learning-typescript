@@ -97,3 +97,31 @@ class cookie {
 let c1 = new cookie("chocolateChip")
 
 
+// constructor
+class bottleMakker {
+    constructor( public name:string, public price:number ) {}
+}
+
+let b11 = new bottleMaker("Milton", 45000);
+let b22 = new bottleMaker("Milton", 45000);
+//------------
+class cookkie {
+    constructor( public name:string, public price:number= 50 ) {}
+}
+let c11 = new cookie("chocolateChip")
+
+
+// constructor
+class bottlleMaker {
+    constructor( public name:string, public price:number ) {}
+}
+
+let b12 = new bottleMaker("Milton", 45000);
+let b21 = new bottleMaker("Milton", 45000);
+//------------
+class cookiie {
+    constructor( public name:string, public price:number= 50 ) {}
+}
+let c12 = new cookie("chocolateChip")
+
+
