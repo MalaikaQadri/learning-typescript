@@ -1,0 +1,8 @@
+npm i typescript -g
+tsc app.ts
+tsc --init / npm tsc --init
+tsc --watch [ auto compile code ] 
+Data Types:
+Primitive
+Reference : thoose who have brackets are reference type value [] {} () 
+difference is that we cannot copy reference values directly like Primitive values but can copy with the other ways 
